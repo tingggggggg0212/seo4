@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯絡我們 | Artisan Hands</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <nav>
+        <div class="logo-container">
+            <img src="assets/logo.png" alt="Artisan Hands Logo" class="logo-img">
+            <span class="brand-name">Artisan Hands</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="about.html">關於我們</a></li>
+            <li><a href="category-embroidery.html">刺繡</a></li>
+            <li><a href="category-yarn.html">毛線</a></li>
+            <li><a href="category-sewing.html">縫紉</a></li>
+            <li><a href="category-beads.html">串珠</a></li>
+            <li><a href="contact.html" style="color: var(--primary);">聯絡我們</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <h1 style="font-size: 3rem; margin-bottom: 2rem;">與我們聯繫</h1>
+            <p style="color: var(--text-light); margin-bottom: 2rem;">
+                如果您有任何疑問、合作建議，或需要客製化服務，請隨時給我們留言。我們通常會在 24 小時內回覆。
+            </p>
+            <div style="margin-top: 3rem;">
+                <p><strong>地址：</strong> 台北市大安區手工藝路 123 號</p>
+                <p><strong>電話：</strong> +886 2 2345 6789</p>
+                <p><strong>電郵：</strong> hello@artisanhands.com</p>
+            </div>
+        </div>
+        <div class="contact-form">
+            <form id="contact-form">
+                <div class="form-group">
+                    <label>您的姓名</label>
+                    <input type="text" placeholder="例如：王小明" required>
+                </div>
+                <div class="form-group">
+                    <label>電子郵件</label>
+                    <input type="email" placeholder="example@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>主旨</label>
+                    <input type="text" placeholder="請問..." required>
+                </div>
+                <div class="form-group">
+                    <label>留言內容</label>
+                    <textarea rows="5" placeholder="請輸入您的訊息..." required></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">送出訊息</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3 class="footer-logo">Artisan Hands</h3>
+                <p>將傳統工藝帶入現代生活。</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Artisan Hands. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('感謝您的留言！我們將儘快與您聯繫。');
+            e.target.reset();
+        });
+    </script>
+</body>
+</html>

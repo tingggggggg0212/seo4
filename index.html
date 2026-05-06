@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Hands | 手工藝品旗艦店</title>
+    <meta name="description" content="Artisan Hands 提供最精緻的刺繡、毛線、縫紉與串珠手工藝品，每一件作品都承載著匠人的心血。">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <nav>
+        <div class="logo-container">
+            <img src="assets/logo.png" alt="Artisan Hands Logo" class="logo-img">
+            <span class="brand-name">Artisan Hands</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="about.html">關於我們</a></li>
+            <li><a href="category-embroidery.html">刺繡</a></li>
+            <li><a href="category-yarn.html">毛線</a></li>
+            <li><a href="category-sewing.html">縫紉</a></li>
+            <li><a href="category-beads.html">串珠</a></li>
+            <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>發現手工藝之美</h1>
+            <p>在 Artisan Hands，我們相信每一針每一線都有其靈魂。探索我們為您精選的手工藝術品。</p>
+            <a href="#featured" class="btn">立即探索</a>
+        </div>
+    </header>
+
+    <section class="section" id="categories">
+        <div class="section-title">
+            <h2>探索分類</h2>
+            <p>從精緻的刺繡到溫暖的毛線織品</p>
+        </div>
+        <div class="categories-grid">
+            <a href="category-embroidery.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=800&q=80" alt="刺繡">
+                <div class="category-overlay"><h3>刺繡</h3></div>
+            </a>
+            <a href="category-yarn.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?auto=format&fit=crop&w=800&q=80" alt="毛線">
+                <div class="category-overlay"><h3>毛線</h3></div>
+            </a>
+            <a href="category-sewing.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1550505393-2c50ec2513c0?auto=format&fit=crop&w=800&q=80" alt="縫紉">
+                <div class="category-overlay"><h3>縫紉</h3></div>
+            </a>
+            <a href="category-beads.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1531995811006-35cb42e1a022?auto=format&fit=crop&w=800&q=80" alt="串珠">
+                <div class="category-overlay"><h3>串珠</h3></div>
+            </a>
+        </div>
+    </section>
+
+    <section class="section" id="featured">
+        <div class="section-title">
+            <h2>精選作品</h2>
+            <p>匠心獨運，只為給您最好的</p>
+        </div>
+        <div class="products-grid" id="products-container">
+            <!-- Products will be loaded via JS -->
+        </div>
+        <div style="text-align: center; margin-top: 4rem;">
+            <a href="category-embroidery.html" class="btn">查看所有商品</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3 class="footer-logo">Artisan Hands</h3>
+                <p>將傳統工藝帶入現代生活。我們致力於推廣手工藝文化，讓更多人感受手工的溫度。</p>
+            </div>
+            <div class="footer-links">
+                <h4>快速連結</h4>
+                <ul>
+                    <li><a href="index.html">首頁</a></li>
+                    <li><a href="about.html">關於我們</a></li>
+                    <li><a href="contact.html">聯絡我們</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>產品類別</h4>
+                <ul>
+                    <li><a href="category-embroidery.html">精緻刺繡</a></li>
+                    <li><a href="category-yarn.html">溫暖毛線</a></li>
+                    <li><a href="category-sewing.html">實用縫紉</a></li>
+                    <li><a href="category-beads.html">閃耀串珠</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Artisan Hands. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Load first 4 products for home page
+        window.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('products-container');
+            container.innerHTML = products.slice(0, 4).map(p => `
+                <div class="product-card" onclick="window.location.href='product-detail.html?id=${p.id}'">
+                    <div class="product-img-wrapper">
+                        <img src="${p.image}" alt="${p.name}">
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">${p.category}</p>
+                        <h3 class="product-name">${p.name}</h3>
+                        <p class="product-price">${p.price}</p>
+                    </div>
+                </div>
+            `).join('');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品詳情 | Artisan Hands</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <nav>
+        <div class="logo-container">
+            <img src="assets/logo.png" alt="Artisan Hands Logo" class="logo-img">
+            <span class="brand-name">Artisan Hands</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="about.html">關於我們</a></li>
+            <li><a href="category-embroidery.html">刺繡</a></li>
+            <li><a href="category-yarn.html">毛線</a></li>
+            <li><a href="category-sewing.html">縫紉</a></li>
+            <li><a href="category-beads.html">串珠</a></li>
+            <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+    </nav>
+
+    <div class="product-detail-container">
+        <div class="product-detail-img">
+            <img id="product-image" src="" alt="Product Image">
+        </div>
+        <div class="product-detail-info">
+            <p id="product-category" class="product-category"></p>
+            <h1 id="product-name"></h1>
+            <p id="product-price" class="price"></p>
+            <p id="product-description" class="description"></p>
+            
+            <button class="btn" style="width: 100%; margin-bottom: 1rem;">加入購物車</button>
+            <button class="btn" style="width: 100%; background: transparent; border: 2px solid var(--secondary); color: var(--secondary);">立即購買</button>
+            
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid rgba(0,0,0,0.1);">
+                <h3>配送資訊</h3>
+                <p style="color: var(--text-light); margin-top: 1rem;">
+                    全場消費滿 $1,000 免運費。手工製品需 3-5 個工作天製作後寄出。
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3 class="footer-logo">Artisan Hands</h3>
+                <p>將傳統工藝帶入現代生活。</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Artisan Hands. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        window.addEventListener('DOMContentLoaded', loadProductDetail);
+    </script>
+</body>
+</html>
